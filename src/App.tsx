@@ -110,7 +110,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
     <div
-      className="min-h-screen antialiased transition-colors duration-500 bg-[radial-gradient(circle_at_top,_rgba(255,255,255,1)_0%,_rgba(245,245,247,1)_48%,_rgba(235,235,240,1)_100%)] text-black dark:bg-[#0b0b0d] dark:text-white"
+      className="min-h-screen antialiased transition-colors duration-500 bg-[radial-gradient(circle_at_top,_rgba(255,255,255,1)_0%,_rgba(245,245,247,1)_48%,_rgba(235,235,240,1)_100%)] text-black dark:bg-none dark:bg-[#0b0b0d] dark:text-white"
     >
       {/* Nav */}
       <header className="sticky top-0 z-50 border-b border-black/5 bg-white/80 backdrop-blur-xl dark:border-white/[0.06] dark:bg-[#0b0b0d]/80">
